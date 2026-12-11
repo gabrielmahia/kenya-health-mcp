@@ -1,4 +1,7 @@
 # 🏥 Kenya Health MCP
+
+> **Health information only. Not medical advice.** This tool returns general public information. It does not diagnose, prescribe, or replace a qualified health worker. In an emergency in Kenya, call **999** or **112**, or Kenya Red Cross **1199**. *Taarifa kwa jumla tu, si ushauri wa kitabibu.* Status: experimental, not clinically validated.
+
 <!-- mcp-name: io.github.gabrielmahia/kenya-health-mcp -->
 MCP server for Kenya health information: a SHIF contribution calculator, a small hand-compiled facility sample (not the master facility list), the maternal care schedule and health rights. It has no live KHIS or DHIS2 connection.
 See also: [swahili-health-mcp](https://github.com/gabrielmahia/swahili-health-mcp)
