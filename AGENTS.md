@@ -12,7 +12,7 @@ Kenya health data MCP server (4th MCP in portfolio).
 ## Rules
 - Data/information only — never diagnose
 - Always cite source (MOH, Social Health Insurance Act 2023, Constitution of Kenya 2010)
-- Emergency number: 0800 720 021 (free, 24hr)
+- Emergency number: 999 or 112. 0800 720 021 is the poison information line, not a general emergency line
 - Respond bilingually when language=sw
 
 <!-- coverage-adaptive-reasoning:v2 -->
